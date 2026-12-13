@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kiso-volatility-mcp"
+version = "5.2.0"
+description = "Kiso Secure MCP server for local Volatility 3 memory forensics"
+readme = "README.md"
+authors = [{name = "Kiso Secure"}]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.urls]
+Repository = "https://github.com/kisosecure/volatility-mcp"
+
+[project.scripts]
+kiso-volatility = "volatility_mcp_server:main"
+
+[tool.setuptools]
+package-dir = {"" = "server"}
+py-modules = ["volatility_mcp_server"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.ruff]
+line-length = 105
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,5 @@
+# Tested application package versions; Python 3.10+.
+# Transitive dependencies are resolved by pip; these are not a complete lock file.
+mcp==1.30.0
+volatility3[full]==2.28.0
+filelock>=3.16,<4
