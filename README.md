@@ -1,5 +1,7 @@
 # Kiso Secure Volatility MCP
 
+![Volatility MCP logo with a red pulse inside a power symbol on a gold background](assets/volatility-mcp.png)
+
 **Author — [Kiso Secure](https://github.com/kisosecure)** · Version 5.2.0 · Python 3.10+ · 24 MCP tools
 
 Use an MCP client to inspect a memory capture, verify its SHA-256, run Volatility 3 plugins and review the results in pages. Long scans return a job ID so the client can check progress without starting the same scan twice. The server keeps each job tied to the image chosen at submission.
